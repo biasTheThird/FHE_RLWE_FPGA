@@ -63,7 +63,7 @@ if { [info exists ::origin_dir_loc] } {
 }
 
 # Set the project name
-set _xil_proj_name_ "testFGPA"
+set _xil_proj_name_ "FHE_RLWE_FPGA"
 
 # Use project name variable, if specified in the tcl shell
 if { [info exists ::user_project_name] } {
