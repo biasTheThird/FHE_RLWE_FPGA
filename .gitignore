@@ -1,0 +1,13 @@
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+*.jou
+*.log
+*.str
+*.xpr
+vivado_pid*.*
+FHE_RLWE_FPGA/
